@@ -4,19 +4,6 @@
 
 Welcome to the Monitoring Stack Deployment project! This repository provides an automated solution to deploy a comprehensive monitoring stack using Ansible. The stack includes Prometheus, Grafana, Loki, AlertManager, Node Exporter, and cAdvisor, orchestrated with Docker containers. The setup is designed for testing purposes and suitable for development environments.
 
-Code in Action: 
-
-1. DigitalOcean:
-
-   
-https://github.com/user-attachments/assets/9448eb22-d5df-42fd-9160-8410cd08cd73
-
-2. Vagrant:
-   
-https://github.com/user-attachments/assets/dedc1d7e-092d-461d-a9ae-a3da90c16c1f
-
-
-
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -127,7 +114,7 @@ Before you begin, ensure you have the following installed on your control machin
 ## Installation
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Aazme/monitoring-stack-ansible.git
+   git clone https://github.com/Senior-Architecture/monitoring-stack-ansible
    cd monitoring-stack-ansible
    ```
 
@@ -275,7 +262,7 @@ We welcome contributions to enhance the functionality and usability of this proj
 
 2. **Clone Your Fork**
    ```bash
-   git clone https://github.com/Aazme/monitoring-stack-ansible.git
+   git clone https://github.com/Senior-Architecture/monitoring-stack-ansible
    cd monitoring-stack-ansible
    ```
 
